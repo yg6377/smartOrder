@@ -1,0 +1,20 @@
+# ===== Build artifacts =====
+[Bb]in/
+[Oo]bj/
+*.dll
+*.exe
+*.pdb
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+
+# ===== 群益 Capital API 통신 로그 (절대 커밋 금지: 세션 토큰/시세 포함) =====
+CapitalLog/
+*.log
+
+# ===== OS / 기타 =====
+.DS_Store
+__MACOSX/
+*.db
